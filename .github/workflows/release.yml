@@ -170,7 +170,7 @@ jobs:
       # through `docker run`.
       - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
-          cosign-release: v2.4.1
+          cosign-release: v3.1.6
 
       # Stage the Apple notary credentials + rcodesign (linux-musl build)
       # under one 0700 directory for the post-archive "Notarize macOS
@@ -481,7 +481,7 @@ jobs:
 
       - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
-          cosign-release: v2.4.1
+          cosign-release: v3.1.6
 
       - name: Build gortex.exe (static mingw runtime)
         shell: bash
@@ -662,7 +662,7 @@ jobs:
     steps:
       - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
-          cosign-release: v2.4.1
+          cosign-release: v3.1.6
 
       - name: Verify every published signature against its published artifact
         env:
