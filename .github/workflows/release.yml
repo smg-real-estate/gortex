@@ -23,7 +23,7 @@ jobs:
   # archives in goreleaser's layout, and uploads them for the `release` job to
   # merge, notarize, sign, and reference from the homebrew cask.
   build-darwin:
-    runs-on: macos-15
+    runs-on: macos-26
     # Only reads the repo and hands off an artifact — no release writes here.
     permissions:
       contents: read
