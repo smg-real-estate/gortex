@@ -50,7 +50,7 @@ env:
 jobs:
   readiness:
     name: Performance readiness (not acceptance)
-    runs-on: ubuntu-24.04-arm
+    runs-on: ubuntu-26.04-arm
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -81,7 +81,7 @@ jobs:
     # Keep the checker strict and retain failed evidence without failing a PR.
     # Job scope also covers preparation, retrieval and artifact-upload failures.
     continue-on-error: true
-    runs-on: ubuntu-24.04-arm
+    runs-on: ubuntu-26.04-arm
     # Complete-run measurement bound: <=120m, plus <=2m owned cleanup.
     # Setup steps total <=20m and always-upload has <=3m. The 15m full-job
     # p95 target is deferred; this operational bound is NOT a new target.
