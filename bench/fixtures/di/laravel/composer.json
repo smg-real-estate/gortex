@@ -3,6 +3,6 @@
   "type": "project",
   "description": "Minimal Laravel fixture for Gortex DI recall — not installed.",
   "require": {
-    "laravel/framework": "^11.0"
+    "laravel/framework": "^13.0"
   }
 }
